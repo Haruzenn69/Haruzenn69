@@ -26,13 +26,6 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 - **Fitur Utama:** Mendukung koneksi Wi-Fi lokal dan ADB/USB dengan latensi rendah, kompatibel untuk lingkungan **Windows** serta **Linux (Wayland & X11)**.
 - **Tech:** `Flutter` • `Dart` • `Python`
 
-### 📊 GitHub Activity
-
-<div align="center">
-  <img height="165em" src="https://github-readme-stats.vercel.app/api?username=Haruzenn69&show_icons=true&theme=catppuccin_mocha&hide_border=true&bg_color=1e1e2e" />
-  <img height="165em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Haruzenn69&layout=compact&theme=catppuccin_mocha&hide_border=true&bg_color=1e1e2e" />
-</div>
-
 ---
 
 <div align="center">
