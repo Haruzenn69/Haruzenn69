@@ -1,6 +1,6 @@
 <div align="center">
 
-# Hi there, Haruzenn 👋
+# Hi there👋
 **Full-Stack Web & Cross-Platform Mobile Developer | Linux Enthusiast**
 
 Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobile yang efisien, fungsional, dan berdesain minimalis.
