@@ -34,7 +34,7 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 ---
 
 <div align="center">
-  <img src="snake-header-phosphpor.svg"
+  <img src="snake-header-phosphor.svg"
      alt="Ular fosfor memakan pelet amber"
      width="1400" height="200">
 <!-- <sub>Built with ☕ and minimalist vibes • Bandung, Indonesia</sub> -->
