@@ -32,7 +32,8 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 - **Tech:** `Flutter` • `Dart` • `C` • `C++`
 
 ---
-<img src="Process.svg" alt="Process" width=600/>
+
 <div align="center">
-  <sub>Built with ☕ and minimalist vibes • Bandung, Indonesia</sub>
+  <img src="Process.svg" alt="Process" width=600/>
+<!-- <sub>Built with ☕ and minimalist vibes • Bandung, Indonesia</sub> -->
 </div>
