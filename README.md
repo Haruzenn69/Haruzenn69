@@ -34,6 +34,6 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 ---
 
 <div align="center">
-  <img src="Process.svg" alt="Process" width=600/>
+  <img src="Process.svg" alt="Process" width=400/>
 <!-- <sub>Built with ☕ and minimalist vibes • Bandung, Indonesia</sub> -->
 </div>
