@@ -29,7 +29,7 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 #### 3. 📱 [To-Board](https://github.com/Haruzenn69/To-Board)
 > Aplikasi *cross-platform* yang mengubah smartphone Android menjadi *virtual touchpad* dan *keyboard* nirkabel maupun via USB untuk PC.
 - **Fitur Utama:** Mendukung koneksi Wi-Fi lokal dan ADB/USB dengan latensi rendah, kompatibel untuk lingkungan **Windows** serta **Linux (Wayland & X11)**.
-- **Tech:** `Flutter` • `Dart` • `Python`
+- **Tech:** `Flutter` • `Dart` • `C` • `C++`
 
 ---
 
