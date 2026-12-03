@@ -26,7 +26,7 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 - **Fitur Utama:** Pendaftaran anggota baru, manajemen kuota dan batasan aktivitas siswa, pendataan kehadiran, serta pengajuan keluar ekstrakurikuler berbasis peran pengguna.
 - **Tech:** `Flutter` • `Dart`
 
-#### 2. 📱 [To-Board](https://github.com/Haruzenn69/To-Board)
+#### 3. 📱 [To-Board](https://github.com/Haruzenn69/To-Board)
 > Aplikasi *cross-platform* yang mengubah smartphone Android menjadi *virtual touchpad* dan *keyboard* nirkabel maupun via USB untuk PC.
 - **Fitur Utama:** Mendukung koneksi Wi-Fi lokal dan ADB/USB dengan latensi rendah, kompatibel untuk lingkungan **Windows** serta **Linux (Wayland & X11)**.
 - **Tech:** `Flutter` • `Dart` • `Python`
