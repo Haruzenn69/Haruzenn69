@@ -17,7 +17,7 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 
 #### 1. 🌐 [Soul](https://github.com/Haruzenn69/Soul)
 > Platform manajemen kegiatan ekstrakurikuler berbasis web untuk SMKN 11 Bandung.
-- **Fitur Utama:** Pendaftaran anggota baru, manajemen kuota dan batasan aktivitas siswa, pendataan kehadiran, serta pengajuan keluar ekstrakurikuler berbasis peran pengguna.
+- **Fitur Utama:** Pendaftaran anggota baru, manajemen kuota dan batasan aktivitas siswa, pendataan kehadiran, pengajuan keluar ekstrakurikuler berbasis peran pengguna, hingga monitoring aktivitas seluruh user.
 - **Tech:** `Laravel` • `PHP 8.4` • `MySQL` • `Tailwind CSS` • `Vite`
 - **Live Demo:** [souleven.my.id](https://souleven.my.id)
 
@@ -34,6 +34,8 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 ---
 
 <div align="center">
-  <img src="Process.svg" alt="Process" width=400/>
+  <img src="snake-header-pixel.svg"
+     alt="Ular hijau memakan apel merah"
+     width="1400" height="200">
 <!-- <sub>Built with ☕ and minimalist vibes • Bandung, Indonesia</sub> -->
 </div>
