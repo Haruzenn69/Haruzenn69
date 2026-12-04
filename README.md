@@ -7,8 +7,6 @@ Siswa Rekayasa Perangkat Lunak (RPL) yang fokus membangun aplikasi web dan mobil
 
 <div align="center">
 
-### 📬 Contact & Socials
-
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mrizqibintangr@gmail.com)
 [![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin-white&logoColor=white)](https://linkedin.com/in/muhammad-rizqi-bintang-ramadhan-b61b61378)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/starrealium)
